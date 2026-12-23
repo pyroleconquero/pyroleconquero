@@ -18,9 +18,6 @@ Java · JavaFX · Programmation orientée objet
 
 ## 📸 Aperçu
 
-### Accueil
-<img width="800" alt="Écran d'accueil" src="https://github.com/user-attachments/assets/6ecf9f66-5a5a-47bd-973d-d6b96ce76fe9" />
-
 ### Choix des joueurs
 <img width="800" alt="Saisie des noms des joueurs" src="https://github.com/user-attachments/assets/af1714bc-a342-42fc-a789-c7c36b4adabc" />
 

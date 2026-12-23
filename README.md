@@ -1,12 +1,12 @@
 # Salut, moi c'est Alexandre 👋
 
-## 🧑‍💻 À propos de moi
+## À propos de moi
 Étudiant en **BUT Informatique** (parcours Réalisation d'applications) à l'**IUT de Montpellier-Sète**, je suis passionné par le développement web et logiciel. Méthodique et rigoureux, j'aime comprendre un besoin, concevoir une solution et la faire évoluer.
 
 Titulaire d'un bac général (spécialités NSI et Mathématiques), j'ai aussi donné des cours de soutien dans ces deux matières, ce qui m'a appris à expliquer clairement des notions complexes.
 
 
-## 🛠️ Compétences
+## Compétences
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -16,7 +16,7 @@ Titulaire d'un bac général (spécialités NSI et Mathématiques), j'ai aussi d
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 
-## 🚀 Mes projets
+## Mes projets
 
 ### 🃏 Dominion (Java)
 Adaptation du jeu de cartes Dominion, où chaque joueur construit son deck au fil de la partie. Le projet met en pratique la programmation orientée objet et la création d'une interface graphique.

@@ -30,5 +30,5 @@ Projet de groupe : un site web pour réunir les anciens étudiants de l'IUT, ave
 ### 🐺 Moutons et loups (Python)
 Simulation de l'évolution d'une population de proies et de prédateurs, avec une interface qui permet de la suivre visuellement.
 
-## 🎯 En dehors du code
+## En dehors du code
 🏋️ Musculation · 🏐 Volley · 🌏 Voyages · 🎬 Cinéma · 🎮 Jeux vidéo
